@@ -37,5 +37,6 @@ In Git, it's very easy to combine ("squash") several commits into one if necessa
 
 4. Emphasize starting with small, incremental changes and avoiding major refactorizations until familiar with the project. A recommended entry point is submitting a patch for a simple typo as a practical introduction to the contribution process.
 
-
+## Important links
+- [Conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) 
 
