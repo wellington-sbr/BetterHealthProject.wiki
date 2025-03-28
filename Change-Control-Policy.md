@@ -9,6 +9,10 @@ Short summary:
 
 ## General guidelines
 ### Structure of commits
+Following the conventionak commit, the basic structure of them is : `<type>[optional scope]: <description>` e.g. `feat: allow provided config object to extend other configs`.
+
+The way the commits must be implemented the commits are:
+
 1. Each commit should be created only for one aspect of code. Different components can not be mixed at me moment of save the changes in the commit, e.g. adding new functionality and code reformatting.
 
 2. Opt for small changes instead of big ones. This is especially important for those just starting to contribute to a project, because it can be really overwhelming to reviewers and yourself to manage it.
@@ -25,7 +29,7 @@ In Git, it's very easy to combine ("squash") several commits into one if necessa
 
 7. The more specific the message, the better. Explain what bug is fixed and what features are added, try to write it in one line.
 
-8. Sometimes, in the commits it's necessary to make a division like "server" or "client", a module name, a directory name, or a file name, that must be implemented to the commit by "component: short description", to see some examples follow the p.6, if not ask some maintainer contributor.
+8. Sometimes, in the commits it's necessary to make a division like "server" or "client", a module name, a directory name, or a file name, that must be implemented like, e.g.: `feat(lang): add Polish language`, to see some examples follow the p.6, if not ask some maintainer contributor.
 
 ## Change process
 
@@ -37,6 +41,7 @@ In Git, it's very easy to combine ("squash") several commits into one if necessa
 
 4. Emphasize starting with small, incremental changes and avoiding major refactorizations until familiar with the project. A recommended entry point is submitting a patch for a simple typo as a practical introduction to the contribution process.
 
-## Important links
-- [Conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) 
+## References
+- [How Conventional commits works](https://www.conventionalcommits.org/en/v1.0.0/) 
+- [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
