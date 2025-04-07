@@ -1,4 +1,4 @@
-# Sprint Planing Title (YY-MM-YYYY)
+# Sprint Planing Title (DD-MM-YYYY)
 
 | Assistant  | Role  |  
 |---|---|
@@ -79,7 +79,7 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Client Improvement Action 2  |  Task Description | 
 | Client Improvement Action 3  |  Task Description | 
 
-# Sprint Retrospective Title (YY-MM-YYYY)
+# Sprint Retrospective Title (DD-MM-YYYY)
 
 | Assistant  | Role  |  
 |---|---|
