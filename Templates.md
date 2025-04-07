@@ -1,4 +1,4 @@
-# Sprint Planing Title (DD-MM-YYYY)
+# Sprint Planning Title (DD-MM-YYYY)
 
 | Assistant  | Role  |  
 |---|---|
@@ -7,7 +7,7 @@
 | XXXXX |  Scrum Master |  
 
 
-## Spring Planing Overview
+## Spring Planning Overview
 
 *Here you need to include a picture of the Spring Planning in the model Kanban*
 
@@ -62,7 +62,7 @@ I: Information
 [DESCRIPTION GOES HERE]
 
 
-## Brun-up (Velocity) Graph
+## Burn-up (Velocity) Graph
 *Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
 [IMAGE GOES HERE]
