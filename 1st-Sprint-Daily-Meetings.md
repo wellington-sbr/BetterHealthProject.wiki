@@ -69,7 +69,7 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Subdivide Tasks | _Malena_ | 10-04-2025 |
+| T | Subdivide Tasks | Malena | 10-04-2025 |
 | T | Create the base for templates on patients side | Ainhoa | 10-04-2025 |
 | T | Create the register and login for patients | Ainhoa | 10-04-2025 |
 | T | Test registration and login for patients | Wellington | 15-04-2025 |
