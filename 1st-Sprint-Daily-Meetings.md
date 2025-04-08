@@ -73,7 +73,6 @@ I: Information
 | T | Create the base for templates on patients side | Ainhoa | 10-04-2025 |
 | T | Create the register and login for patients | Ainhoa | 10-04-2025 |
 | T | Test registration and login for patients | Wellington | 15-04-2025 |
-| T | Implement Continous Testing for the Project | Wellington | 17-04-2025 |
 
 T: Task
 D: Decision
