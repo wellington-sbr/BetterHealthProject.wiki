@@ -10,11 +10,12 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| _P1_ | __ | __ | __ |
+| _P1_ | Labels of user stories issues | Wellin | Creation of labels for better comprehension |
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
+| T | Define user stories as issues | Malena | 25-03-2025 |
 | T | Show the prototypes to the stakeholders | Krishna | 27-03-2025 |
 | D | Meet with stakeholders for a focus group | Malena | 27-03-2025 |
 | T | Subdivide Tasks | Malena | 10-04-2025 |
@@ -37,7 +38,8 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| _P1_ | __ | __ | __ |
+| P1 | Inconsistent Issues | Ainhoa | Fix some names of the issues for better comprehension |
+
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
@@ -63,8 +65,7 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| P1 | Inconsistent Issues | Ainhoa | User Stories poorly divided to develop yet |
-| P2 | Non existing tests | Wellington | Continous Testing not implemented yet |
+| P1 | Restructure the issues | Ainhoa | User Stories poorly divided to develop yet |
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
