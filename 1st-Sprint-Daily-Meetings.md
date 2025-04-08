@@ -21,6 +21,8 @@ T: Task
 D: Decision
 I: Information
 
+***
+
 # Daily Meeting: 27-03-2025
 
 | Assistant  | Role  |  
@@ -43,6 +45,8 @@ I: Information
 T: Task
 D: Decision
 I: Information
+
+***
 
 # Daily Meeting: 08-04-2025
 
