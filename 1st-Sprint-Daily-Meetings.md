@@ -99,6 +99,7 @@ I: Information
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Start implementing subtasks | Team| 10-04-2025 |
+| T | Create the register and login for patients | Kris| 10-04-2025 |
 | T | Test registration and login for patients | Wellington | 15-04-2025 |
 
 T: Task
