@@ -107,3 +107,84 @@ D: Decision
 I: Information
 
 ***
+
+# Daily Meeting: 15-04-2025 [PENDIENTE]
+
+| Assistant  | Role  |  
+|---|---|
+| Ainhoa  | Development Lead |   
+| Krishna | Design and Documentation Lead |  
+| Malena |  Scrum Master |  
+| Wellington | Testing Lead |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+| P1 | __| __ | __ |
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T |  |  | -04-2025 |
+| T |  | | -04-2025 |
+| T |  | | -04-2025 |
+
+T: Task
+D: Decision
+I: Information
+
+***
+
+# Daily Meeting: 17-04-2025 [PENDIENTE]
+
+| Assistant  | Role  |  
+|---|---|
+| Ainhoa  | Development Lead |   
+| Krishna | Design and Documentation Lead |  
+| Malena |  Scrum Master |  
+| Wellington | Testing Lead |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+| P1 | __| __ | __ |
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T |  |  | -04-2025 |
+| T |  | | -04-2025 |
+| T |  | | -04-2025 |
+
+T: Task
+D: Decision
+I: Information
+
+***
+
+# Daily Meeting: 22-04-2025 [PENDIENTE]
+
+| Assistant  | Role  |  
+|---|---|
+| Ainhoa  | Development Lead |   
+| Krishna | Design and Documentation Lead |  
+| Malena |  Scrum Master |  
+| Wellington | Testing Lead |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+| P1 | __| __ | __ |
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T |  |  | -04-2025 |
+| T |  | | -04-2025 |
+| T |  | | -04-2025 |
+
+T: Task
+D: Decision
+I: Information
+
+***
