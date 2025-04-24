@@ -1,4 +1,4 @@
-# Sprint Review Title (DD-MM-YYYY)
+# Sprint Review (24-04-2025)
 
 ## Work Scheduled/Performed
 
