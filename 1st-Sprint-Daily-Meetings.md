@@ -190,3 +190,28 @@ D: Decision
 I: Information
 
 ***
+# Daily Meeting: 24-04-2025
+
+| Assistant  | Role  |  
+|---|---|
+| Ainhoa  | Development Lead |   
+| Krishna | Design and Documentation Lead |  
+| Malena |  Scrum Master |  
+| Wellington | Testing Lead |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+| _P1_ |  |  |  |
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | |  |  |
+| T |  |  | |
+| D | |  |  |
+| T |  |  |  |
+
+T: Task
+D: Decision
+I: Information
