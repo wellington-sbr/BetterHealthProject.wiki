@@ -4,9 +4,10 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-|  |   |   [Yes/No] |
-|  |   |  [Yes/No] |
-|  |   |  [Yes/No] |
+| Profile Patient |   |   [Yes/No] |
+| Administrative Panel |   |  [Yes/No] |
+| Appointment modifications |   |  [Yes/No] |
+| Registration, login and logout |   |  [Yes/No] |
 
 ## Burn-down Graph
 
@@ -30,6 +31,7 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description | 
+| Differentiate Clients| Differentiate if the user have or doesn't have a health assurance |  
+| Restrict appointments|  Ask for the limitation of simultaneous appointments | 
+| Protect Admin Url  |  Protect the url of the admin |
+| Register the canceled appointments |  To show the admin the changes madded by the client and be able to justify them |
