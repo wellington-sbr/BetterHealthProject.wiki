@@ -4,10 +4,10 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Profile Patient |   |   [Yes/No] |
-| Administrative Panel |   |  [Yes/No] |
-| Appointment modifications |   |  [Yes/No] |
-| Registration, login and logout |   |  [Yes/No] |
+| Profile Patient | Show the personal data of the user plus show: my appointments, settings and notifications  | No |
+| Administrative Panel | Create the role of staff to manage appointments  | No |
+| Appointment modifications | Show the services and available time to program and appointment  |  Yes |
+| Registration, login and logout |  Create the base of the HTML templates, the login, registration and logout |  Yes |
 
 ## Burn-down Graph
 
