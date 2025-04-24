@@ -147,14 +147,16 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| P1 | __| __ | __ |
+| P1 | T | Malena | Faced difficulties applying CSS styling to the profile section |
+|P2| T | Krishna | Issues encountered when saving appointments to the history record |
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T |  |  | -04-2025 |
-| T |  | | -04-2025 |
-| T |  | | -04-2025 |
+| T | Created basic structure for profile, My Appointments, Settings, and Contact sections | Malena  | 17-04-2025 |
+| T | Updated and reorganized forms related to profile and appointments | Malena| 17-04-2025 |
+| T |  Merged the initial part of appointment management | Krishna | 17-04-2025 |
+| T |  Developed the appointment history part, to view scheduled appointments | Krishna | 17-04-2025 |
 
 T: Task
 D: Decision
