@@ -135,7 +135,7 @@ I: Information
 
 ***
 
-# Daily Meeting: 17-04-2025 [PENDIENTE]
+# Daily Meeting: 17-04-2025
 
 | Assistant  | Role  |  
 |---|---|
