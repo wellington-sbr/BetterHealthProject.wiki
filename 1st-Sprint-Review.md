@@ -12,8 +12,6 @@
 
 ## Burn-down Graph
 
-The burndown chart shows:
-
 The burndown chart is especially useful because:
 
 * It visualizes outstanding work that decreases over time, clearly showing how much remains to be done.
