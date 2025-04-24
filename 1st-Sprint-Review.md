@@ -10,22 +10,35 @@
 | Registration, login and logout |  Create the base of the HTML templates, the login, registration and logout |  Yes |
 
 
-
 ## Burn-down Graph
 
-*Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
+The burndown chart shows:
+
+The burndown chart is especially useful because:
+
+* It visualizes outstanding work that decreases over time, clearly showing how much remains to be done.
+* It allows you to compare actual progress against the expected ideal speed, identifying early deviations.
+* Helps predict whether deadlines will be met based on the current resolution trend.
+* Facilitates detection of bottlenecks when the line remains flat (indicating that issues are not being resolved).
+* Provides a clear view of the team's velocity relative to the project scope.
 
 [Burn-down Graph image](https://imgur.com/8klGblO)
 
-[DESCRIPTION GOES HERE]
+[SCRUM Master opinion]
 
 
 ## Burn-up (Velocity) Graph
-*Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
+
+The burn-up chart is especially useful because:
+
+* It clearly shows the work acceleration trend (the slope of the cumulative line).
+* Visualizes the consistency (or inconsistency) in weekly velocity.
+* Allows you to see how each phase contributes to overall progress.
+* Provides a clear view of the full scope of the job.
 
 [Burn-up Graph image](https://imgur.com/xyOS3BB)
 
-[DESCRIPTION GOES HERE]
+[SCRUM Master opinion]
 
 ## Client Improvements 
 
