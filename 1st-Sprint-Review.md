@@ -15,7 +15,7 @@
 
 *Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-https://imgur.com/8klGblO
+[Burn-down Graph image](https://imgur.com/8klGblO)
 
 [DESCRIPTION GOES HERE]
 
@@ -23,7 +23,7 @@ https://imgur.com/8klGblO
 ## Burn-up (Velocity) Graph
 *Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-https://imgur.com/xyOS3BB
+[Burn-up Graph image](https://imgur.com/xyOS3BB)
 
 [DESCRIPTION GOES HERE]
 
