@@ -5,7 +5,7 @@
 | Action  | Brief Description  | Completed  
 |---|---|---|
 | Profile Patient | Show the personal data of the user plus show: my appointments, settings and notifications  | No |
-| Administrative Panel | Create the role of staff to manage appointments  | No |
+| Administrative Panel | Create the role of staff to manage appointments, show a calendar and programmed appointments  | No |
 | Appointment modifications | Show the services and available time to program and appointment  |  Yes |
 | Registration, login and logout |  Create the base of the HTML templates, the login, registration and logout |  Yes |
 
