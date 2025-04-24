@@ -221,10 +221,13 @@ I: Information
 |---|---|---|---|
 | T | The process of developing the profile in more detail continues | Malena | 24-02-2025 |
 | D | Application home page | Malena | 24-02-2025 |
+| D | Making appointment notifications | Malena | 24-02-2025 |
+| T | Development of the profile settings | Malena | 24-02-2025 |
 | T | Services begin to be applied in client appointments | Krishna  | 24-02-2025 |
-| D | Filter development and appointment details | Krishna | 24-02-2025 |
+| D | Development of appointment history filters | Krishna | 24-02-2025 |
+| D | Development of appointment history details | Krishna | 24-02-2025 |
 | D | Develop part of rescheduling and cancellation of appointments | Ainhoa | 24-02-2025 |
-| D | Correctly applied style guide | Ainnhoa | 24-02-2025 |
+| D | Correctly applied style guide | Ainhoa | 24-02-2025 |
 | D | Display the calendar in the administration panel | Wellington | 24-04-2025 |
 | D | Show client appointments in the administrative panel | Wellington | 24-04-2025 |
 
