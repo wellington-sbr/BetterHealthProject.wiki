@@ -22,7 +22,7 @@
 |---|---|
 | Follow the development structure | Description of the action to overcome the identified issues  |   
 | Update on time |  Update the documentation and design consistently to keep track with the implementation |  
-| Action 2 |  Description of the action to overcome the identified issues  |  
+|  |    |  
 | Automate tests | Implement end-to-end testing in order to try out every feature faster |
 
 ## Next Sprint Team Organization
