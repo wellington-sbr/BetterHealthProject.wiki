@@ -221,7 +221,7 @@ I: Information
 |---|---|---|---|
 | T | The process of developing the profile in more detail continues | Malena | 24-02-2025 |
 | D | Application home page | Malena | 24-02-2025 |
-| D | Making appointment notifications | Malena | 24-02-2025 |
+| T | Making appointment notifications | Malena | 24-02-2025 |
 | T | Development of the profile settings | Malena | 24-02-2025 |
 | T | Services begin to be applied in client appointments | Krishna  | 24-02-2025 |
 | D | Development of appointment history filters | Krishna | 24-02-2025 |
