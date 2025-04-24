@@ -22,8 +22,7 @@ The burndown chart is especially useful because:
 
 [Burn-down Graph image](https://imgur.com/8klGblO)
 
-[SCRUM Master opinion]
-
+From our point of view, it seems we've been closing issues as soon as we've finished either a task coming from the user stories or a decision made into a task. This means we've been working on some phases and completing tasks related to coding, building and planning for the project but there is still work to be done that might be achieved as soon as possible.
 
 ## Burn-up (Velocity) Graph
 
@@ -36,7 +35,7 @@ The burn-up chart is especially useful because:
 
 [Burn-up Graph image](https://imgur.com/xyOS3BB)
 
-[SCRUM Master opinion]
+As it seems reflected on the graph, we've worked as twice on the 2nd and 4th week because of the unability to complete any tasks on the 1st week. This means we should work more balanced and try to not let behind important tasks. 
 
 ## Client Improvements 
 
