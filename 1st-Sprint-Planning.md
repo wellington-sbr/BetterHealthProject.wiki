@@ -13,6 +13,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description |  
+| Malena  | Profile development and appointment management  |   
+| Aihnoa |  Appointment management |  
+| Krishna |  Appointment history and appointment management |
+| Wellington |  Administrative panel |    
