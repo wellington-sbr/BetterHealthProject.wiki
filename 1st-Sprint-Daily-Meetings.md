@@ -93,7 +93,7 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| P1 | __| __ | __ |
+| P1 | I | Problems with splitting subtasks  | Team |
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
@@ -108,7 +108,7 @@ I: Information
 
 ***
 
-# Daily Meeting: 15-04-2025 [PENDIENTE]
+# Daily Meeting: 15-04-2025 
 
 | Assistant  | Role  |  
 |---|---|
@@ -120,14 +120,15 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| P1 | __| __ | __ |
+| P1 | T | Malena | Profile picture not showing |
+
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T |  |  | -04-2025 |
-| T |  | | -04-2025 |
-| T |  | | -04-2025 |
+| T | In profile development  | Malena | 15-04-2025 |
+| T | In appointment and history management development  | Krishna | 15-04-2025 |
+| T | In admin panel development | Wellington | 15-04-2025 |
 
 T: Task
 D: Decision
@@ -153,10 +154,10 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Created basic structure for profile, My Appointments, Settings, and Contact sections | Malena  | 17-04-2025 |
-| T | Updated and reorganized forms related to profile and appointments | Malena| 17-04-2025 |
-| T |  Merged the initial part of appointment management | Krishna | 17-04-2025 |
-| T |  Developed the appointment history part, to view scheduled appointments | Krishna | 17-04-2025 |
+| D | Created basic structure for profile, My Appointments, Settings, and Contact sections | Malena  | 17-04-2025 |
+| D | Updated and reorganized forms related to profile and appointments | Malena | 17-04-2025 |
+| D |  Merged the initial part of appointment management | Krishna | 17-04-2025 |
+| D |  Developed the appointment history part, to view scheduled appointments | Krishna | 17-04-2025 |
 
 T: Task
 D: Decision
@@ -164,7 +165,7 @@ I: Information
 
 ***
 
-# Daily Meeting: 22-04-2025 [PENDIENTE]
+# Daily Meeting: 22-04-2025 
 
 | Assistant  | Role  |  
 |---|---|
@@ -176,14 +177,21 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| P1 | __| __ | __ |
+| P1 | T | Malena | Problems when trying to aggregate services for patients |
+| P2 | T | Wellington | Problems when trying to show up the appointments for admin |
+
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T |  |  | -04-2025 |
-| T |  | | -04-2025 |
-| T |  | | -04-2025 |
+| T | Review and testing of appointment implementation changes | Malena | 22-04-2025 |
+| D | Reversing previous changes to appointment implementation | Ainhoa | 22-04-2025 |
+| T | Development of filtering part and appointment details | Krishna | 22-04-2025 | 
+| T | Troubleshooting problems with the integration of patient services | Malena | 22-04-2025 |
+
+| T | Apply the correct style guide to the project  | Ainhoa | 22-04-2025 |
+| T | Fix the calendar view on admin panel | Wellington | 22-04-2025 |
+
 
 T: Task
 D: Decision
@@ -202,15 +210,23 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| _P1_ |  |  |  |
+| P1 | T | Malena | Problems in applying services at client appointments |
+| P2 | T | Ainhoa | Problems applying the style guide |
+| P3 | T | Krishna | Problems when applying filters in the appointment history |
+| P4 | T | Wellington | Problems accessing the administrative panel |
+| P5 | T | Team | Problems deploying the application in render |
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | |  |  |
-| T |  |  | |
-| D | |  |  |
-| T |  |  |  |
+| T | The process of developing the profile in more detail continues | Malena | 24-02-2025 |
+| D | Application home page | Malena | 24-02-2025 |
+| T | Services begin to be applied in client appointments | Krishna  | 24-02-2025 |
+| D | Filter development and appointment details | Krishna | 24-02-2025 |
+| D | Develop part of rescheduling and cancellation of appointments | Ainhoa | 24-02-2025 |
+| D | Correctly applied style guide | Ainnhoa | 24-02-2025 |
+| D | Display the calendar in the administration panel | Wellington | 24-04-2025 |
+| D | Show client appointments in the administrative panel | Wellington | 24-04-2025 |
 
 T: Task
 D: Decision
