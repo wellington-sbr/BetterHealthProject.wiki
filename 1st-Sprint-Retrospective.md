@@ -20,7 +20,7 @@
 
 | Action  | Description |  
 |---|---|
-| Follow the development structure | Description of the action to overcome the identified issues  |   
+| Follow the development structure |   |   
 | Update on time |  Update the documentation and design consistently to keep track with the implementation |  
 |  |    |  
 | Automate tests | Implement end-to-end testing in order to try out every feature faster |
