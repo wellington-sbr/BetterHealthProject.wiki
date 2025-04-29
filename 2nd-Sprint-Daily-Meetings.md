@@ -1,0 +1,27 @@
+# Daily Meeting: 29-04-2025
+
+| Assistant  | Role  |  
+|---|---|
+| Ainhoa  | Development Lead |   
+| Krishna | Design and Documentation Lead |  
+| Malena |  Scrum Master |  
+| Wellington | Testing Lead |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+| _P1_ |  |
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Define new user stories as issues | Malena | -04-2025 |
+| T |  | | -04-2025 |
+| T |  | | -04-2025 |
+| T | Subdivide new tasks | Malena | -04-2025 |
+
+T: Task
+D: Decision
+I: Information
+
+***
