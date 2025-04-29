@@ -10,7 +10,7 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| _P1_ |  |
+| P1 |  |
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
