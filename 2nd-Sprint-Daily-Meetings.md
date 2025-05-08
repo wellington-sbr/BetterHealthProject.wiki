@@ -82,7 +82,7 @@ I: Information
 
 ***
 
-# Daily Meeting: 08-05-2025
+# Daily Meeting: 08-05-2025 (ubdivisin isues)
 
 | Assistant  | Role  |  
 |---|---|
