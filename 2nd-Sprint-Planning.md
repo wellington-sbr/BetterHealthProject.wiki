@@ -13,7 +13,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Malena  |   |   
-| Aihnoa |   |  
-| Krishna |   |
-| Wellington |   |    
+| Malena  | Finance role interface and access controls |   
+| Aihnoa | Invoice generation engine and billing logic |  
+| Krishna | Invoice delivery automation + UI design/documentation |
+| Wellington | End-to-end testing of finance workflows |    
