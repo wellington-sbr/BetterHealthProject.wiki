@@ -12,7 +12,7 @@
 ---
 
 ## Burn-down Graph  
-[![Burn-down Chart](https://imgur.com/8klGblO)]  
+[Burn-down Graph image](https://imgur.com/8klGblO)  
 **Analysis:**  
 - Mid-sprint plateau (06-12/05) due to discount logic and permission issues  
 - Late acceleration after integration fixes (15-22/05)  
@@ -21,7 +21,7 @@
 ---
 
 ## Burn-up (Velocity) Graph  
-[![Burn-up Chart](https://imgur.com/xyOS3BB)]  
+[Burn-up Velocity image](https://imgur.com/8klGblO)  
 **Velocity Metrics:**  
 - Initial velocity: 22 story points (setup tasks)  
 - Mid-sprint dip: 8 story points (discount engine refactor)  
