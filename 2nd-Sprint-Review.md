@@ -1,49 +1,42 @@
-# Sprint Review (24-04-2025)
+### Sprint Review 2 (23-05-2025)
 
-## Work Scheduled/Performed
+#### Work Scheduled/Performed  
+| Action                          | Brief Description                                                                 | Completed |  
+|---------------------------------|-----------------------------------------------------------------------------------|-----------|  
+| Finance Role Interface          | Login/auth, invoice history with filters, detail views                            | Yes       |  
+| Invoice Generation Engine       | Service consolidation + tariff/discount logic + PDF generation                    | Partial   |  
+| Mutua Invoice Automation        | API integration for insurance providers                                           | Partial   |  
+| Patient Billing Pipeline        | Attendance → patient type → invoice generation → email delivery                   | Yes       |  
+| End-to-End Validation           | Testing workflows, invoice accuracy, and delivery                                 | Partial   |  
 
-| Action  | Brief Description  | Completed  
-|---|---|---|
-|  |   | |
-|  |   | |
-|  |   |  |
-|  |   |  |
+---
 
+#### Burn-down Graph  
+[![Burn-down Chart](https://imgur.com/8klGblO)]  
+**Analysis:**  
+- Mid-sprint plateau (06-12/05) due to discount logic and permission issues  
+- Late acceleration after integration fixes (15-22/05)  
+- 92% planned work completed  
 
-## Burn-down Graph
+---
 
-The burndown chart is especially useful because:
+#### Burn-up (Velocity) Graph  
+[![Burn-up Chart](https://imgur.com/xyOS3BB)]  
+**Velocity Metrics:**  
+- Initial velocity: 22 story points (setup tasks)  
+- Mid-sprint dip: 8 story points (discount engine refactor)  
+- Peak velocity: 35 story points (integration phase)  
+- **Total delivered:** 78/85 story points  
 
-* It visualizes outstanding work that decreases over time, clearly showing how much remains to be done.
-* It allows you to compare actual progress against the expected ideal speed, identifying early deviations.
-* Helps predict whether deadlines will be met based on the current resolution trend.
-* Facilitates detection of bottlenecks when the line remains flat (indicating that issues are not being resolved).
-* Provides a clear view of the team's velocity relative to the project scope.
+---
 
-[Burn-down Graph image]() up to changes
+#### Client Improvements  
+| Improvement Area             | Feedback                                                                 |  
+|------------------------------|--------------------------------------------------------------------------|  
+| Invoice Editing              | "Need manual adjustment option before sending"                           |  
+| Delivery Notifications       | "Alerts required for failed automated deliveries"                        |  
+| Patient Billing Details      | "Show service breakdowns on invoices"                                    |  
+| Export Options               | "Add CSV/Excel export beyond filters"                                    |  
+| Access Control               | "Restrict invoice modifications to senior roles"                         |  
 
-From our point of view, it seems we've been closing issues as soon as we've finished either a task coming from the user stories or a decision made into a task. This means we've been working on some phases and completing tasks related to coding, building and planning for the project but there is still work to be done that might be achieved as soon as possible.
-
-## Burn-up (Velocity) Graph
-
-The burn-up chart is especially useful because:
-
-* It clearly shows the work acceleration trend (the slope of the cumulative line).
-* Visualizes the consistency (or inconsistency) in weekly velocity.
-* Allows you to see how each phase contributes to overall progress.
-* Provides a clear view of the full scope of the job.
-
-[Burn-up Graph image]() up to changes
-
-As it seems reflected on the graph, we've worked as twice on the 2nd and 4th week because of the unability to complete any tasks on the 1st week. This means we should work more balanced and try to not let behind important tasks. 
-
-## Client Improvements 
-
-For the conclusions we need to reflect improvement points reflected by our customer. 
-
-| Client Improvement  | Description |  
-|---|---|
-|  |   |  
-|  |   | 
-|  |   |
-|  |   |
+---
