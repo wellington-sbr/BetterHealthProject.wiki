@@ -20,10 +20,10 @@
 
 | Action  | Description |  
 |---|---|
-| Edge-Case Workshops | Host weekly spec reviews to identify calculation edge cases before implementation |
-| API Change Buffer | Build 2-day contingency for external dependencies like mutua integrations |
-| Permission Matrix | Create visual RBAC mapping for complex roles (e.g., senior finance) |
-| Shift-Left Testing | Start validation during development phase instead of end-of-sprint |
+| Review Special Cases Early | Discuss calculation exceptions before coding starts |  
+| Add Buffer for External Changes | Plan extra time for integrations that might change |  
+| Simplify Permission Setup | Create clear guide for role-based access |  
+| Test While Developing | Start testing features as they're built, not all at end |  
 
 ## Next Sprint Team Organization
 
