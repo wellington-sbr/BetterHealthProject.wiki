@@ -13,6 +13,7 @@
 
 ## Burn-down Graph  
 [Burn-down Graph image](https://imgur.com/8klGblO)  
+
 **Analysis:**  
 - Mid-sprint plateau (06-12/05) due to discount logic and permission issues  
 - Late acceleration after integration fixes (15-22/05)  
@@ -22,6 +23,7 @@
 
 ## Burn-up (Velocity) Graph  
 [Burn-up Graph image](https://imgur.com/xyOS3BB)
+
 **Velocity Metrics:**  
 - Initial velocity: 22 story points (setup tasks)  
 - Mid-sprint dip: 8 story points (discount engine refactor)  
@@ -31,6 +33,9 @@
 ---
 
 ## Client Improvements  
+
+For the conclusions we need to reflect improvement points reflected by our customer.
+
 | Client Improvement          | Description |  
 |---|---|
 | Manual Invoice Adjustments | Allow manual adjustments to invoices before sending to mutuas/patients |
