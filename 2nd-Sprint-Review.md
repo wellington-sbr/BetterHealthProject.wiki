@@ -1,6 +1,6 @@
-### Sprint Review 2 (23-05-2025)
+# Sprint Review 2 (23-05-2025)
 
-#### Work Scheduled/Performed  
+## Work Scheduled/Performed  
 | Action                          | Brief Description                                                                 | Completed |  
 |---------------------------------|-----------------------------------------------------------------------------------|-----------|  
 | Finance Role Interface          | Login/auth, invoice history with filters, detail views                            | Yes       |  
@@ -11,7 +11,7 @@
 
 ---
 
-#### Burn-down Graph  
+## Burn-down Graph  
 [![Burn-down Chart](https://imgur.com/8klGblO)]  
 **Analysis:**  
 - Mid-sprint plateau (06-12/05) due to discount logic and permission issues  
@@ -20,7 +20,7 @@
 
 ---
 
-#### Burn-up (Velocity) Graph  
+## Burn-up (Velocity) Graph  
 [![Burn-up Chart](https://imgur.com/xyOS3BB)]  
 **Velocity Metrics:**  
 - Initial velocity: 22 story points (setup tasks)  
@@ -30,7 +30,7 @@
 
 ---
 
-#### Client Improvements  
+## Client Improvements  
 | Improvement Area             | Feedback                                                                 |  
 |------------------------------|--------------------------------------------------------------------------|  
 | Invoice Editing              | "Need manual adjustment option before sending"                           |  
