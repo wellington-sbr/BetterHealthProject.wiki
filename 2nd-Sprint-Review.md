@@ -21,7 +21,7 @@
 ---
 
 ## Burn-up (Velocity) Graph  
-[Burn-up Velocity image](https://imgur.com/8klGblO)  
+[Burn-up Graph image](https://imgur.com/xyOS3BB)
 **Velocity Metrics:**  
 - Initial velocity: 22 story points (setup tasks)  
 - Mid-sprint dip: 8 story points (discount engine refactor)  
@@ -31,12 +31,12 @@
 ---
 
 ## Client Improvements  
-| Improvement Area             | Feedback                                                                 |  
-|------------------------------|--------------------------------------------------------------------------|  
-| Invoice Editing              | "Need manual adjustment option before sending"                           |  
-| Delivery Notifications       | "Alerts required for failed automated deliveries"                        |  
-| Patient Billing Details      | "Show service breakdowns on invoices"                                    |  
-| Export Options               | "Add CSV/Excel export beyond filters"                                    |  
-| Access Control               | "Restrict invoice modifications to senior roles"                         |  
+| Client Improvement          | Description |  
+|---|---|
+| Manual Invoice Adjustments | Allow manual adjustments to invoices before sending to mutuas/patients |
+| Delivery Notifications | Notify finance staff when automated deliveries fail |
+| Service Breakdowns | Show detailed service breakdowns on patient invoices |
+| Export Options | Add CSV/Excel export for invoice history |
+| Access Control | Restrict invoice modifications to senior finance roles |
 
 ---
