@@ -1,6 +1,6 @@
 Welcome to the Quality Management section of the Better Health Project wiki. This page hosts our comprehensive Quality Plan, which outlines the strategies, methodologies, and tools we're using to ensure the highest standards throughout our development lifecycle.
 
-[Click here to see the Quality Plan](https://drive.google.com/file/d/10Uegt5n4M4VqWJLKqXjKbtXCfHM_Mavu/view?usp=sharing)
+[Click here to see the Quality Plan](https://drive.google.com/file/d/1Iok3WFqxmHtaXtHHN-Buz0Jnx-qEXadh/view?usp=sharing)
 
 ## About This Document
 This Quality Plan was developed by our team (Krishna Ocaña Zevallos, Ainhoa Pérez Garcia, Malena Diaz Candia, and Wellington Báez) to establish clear quality objectives and processes for our appointment and billing management system. The plan covers:
