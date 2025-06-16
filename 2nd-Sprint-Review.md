@@ -12,7 +12,7 @@
 ---
 
 ## Burn-down Graph  
-[Burn-down Graph image](https://imgur.com/8klGblO)  
+[Burn-down Graph image](https://imgur.com/a7cpGCq)  
 
 **Analysis:**  
 - Mid-sprint plateau (06-12/05) due to discount logic and permission issues  
@@ -22,7 +22,7 @@
 ---
 
 ## Burn-up (Velocity) Graph  
-[Burn-up Graph image](https://imgur.com/xyOS3BB)
+[Burn-up Graph image](https://imgur.com/sEShUD9)
 
 **Velocity Metrics:**  
 - Initial velocity: 22 story points (setup tasks)  
